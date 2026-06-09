@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    text-align: center;
+    color: green;
+}
+
+#pokemon-container {
+    display: grid;
+    grid-template-columns:repeat(auto-fit, minmax(300px, 1fr));
+    gap: 15px;
+    color: green;
+}
+
+.card {
+    border: 2px solid black;
+    padding: 10px;
+    text-align: center;
+}
+
+.card img {
+    width: 100px;
+    height: 100px;
+}
+
+button {
+    padding: 10px 10px;
+    background-color: lightgreen;
+}
+
+.details-card {
+    text-align: center;
+    border: 1px solid yellow;
+    padding: 20px;
+    width: 300px;
+    
+}
+
+.details-card img {
+    width: 100px;
+}
